@@ -1,0 +1,5 @@
+{
+  "name": "SOOT",
+  "description": "AI crypto wallet cleaner that scans for spam NFTs, scam tokens, and malicious contract approvals.",
+  "requestFramePermissions": []
+}
